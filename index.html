@@ -65,13 +65,13 @@
         cellQty.textContent = grouped[name].quantity.toLocaleString();
 
         let cellAmt = row.insertCell(); //insert cell contents on each pass
-        cellAmt.textContent = '$' + Number(grouped[name].totalAmount.toFixed(2)).toLocaleString();
+        cellAmt.textContent = '$ ' + Number(grouped[name].totalAmount.toFixed(2)).toLocaleString();
       }
 
       let footRow = table.insertRow();
         footRow.insertCell().outerHTML = '<th>Grand Totals:</th>';
         footRow.insertCell().outerHTML = '<th>' + grandTotalQty.toLocaleString() + '</th>';
-        footRow.insertCell().outerHTML = '<th>$' + Number(grandTotalAmount.toFixed(2)).toLocaleString() + '</th>';
+        footRow.insertCell().outerHTML = '<th>$ ' + Number(grandTotalAmount.toFixed(2)).toLocaleString() + '</th>';
 
       document.getElementById('output').appendChild(table);  // Display the table object in output div above
     }  // end of async function 
