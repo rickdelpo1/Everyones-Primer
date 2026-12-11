@@ -1,0 +1,1 @@
+This ebook is a MUST-Have to improve AWS skills along with knowledge of Data and Plain Javascript. It is only 61 pages and it is called a primer because once you complete the project you can decide if coding is right for your career path
