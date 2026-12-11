@@ -51,7 +51,7 @@ also perhaps a brief mention to the user disclosing that we are collecting count
     try {
         await fetch(lambdaUrl, {
             method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
+            headers: { 'Content-Type': 'text/plain' },
             body: JSON.stringify(payload)  //pass above payload
         });
         hasSubmitted = true; // boolean kicks in, Now safe to track leaves
